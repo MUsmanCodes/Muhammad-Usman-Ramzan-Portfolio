@@ -1,0 +1,581 @@
+{
+ "updated": "2026-12-30T11:20:00Z",
+ "projects": [
+  {
+   "id": "student-portal",
+   "title": "Student Portal Online",
+   "cat": [
+    "Web"
+   ],
+   "status": "Live",
+   "client": "Live Website · University Portal",
+   "summary": "University portal with Face ID sign-in, online exams, results and attendance. Student demo project.",
+   "points": [
+    "Separate pages for students, staff and admin",
+    "Online exams and exam centre",
+    "Results, attendance, fees and timetable",
+    "Password and Face ID sign-in"
+   ],
+   "problem": "Exams, results, fees and attendance usually sit in separate places.",
+   "result": "One portal where each person opens only their own records.",
+   "stack": [
+    "React",
+    "JavaScript",
+    "Python",
+    "Flask",
+    "Node.js",
+    "Oracle PL/SQL"
+   ],
+   "live": "https://musmancodes.github.io/Student-Portal-Online-/",
+   "code": "https://github.com/MUsmanCodes/Student-Portal-Online-",
+   "img": "projects/student-portal.avif"
+  },
+  {
+   "id": "aura-ai-home",
+   "title": "AURA AI Home",
+   "cat": [
+    "Web",
+    "AI"
+   ],
+   "status": "Live",
+   "client": "Live Website · Smart Home",
+   "summary": "Smart home control by voice, by hand gesture or by touch.",
+   "points": [
+    "Voice commands in English, Urdu or Hindi",
+    "Hand gestures read by the camera",
+    "Lights, fans, AC, curtains and door lock",
+    "Timers and energy estimates"
+   ],
+   "problem": "Every smart device comes with its own app and its own buttons.",
+   "result": "One dashboard that runs the whole house. The live version is a preview with sample data.",
+   "stack": [
+    "React",
+    "Python",
+    "Flask",
+    "SQL",
+    "MediaPipe",
+    "Raspberry Pi"
+   ],
+   "live": "https://musmancodes.github.io/Aura-ai-home/",
+   "code": "https://github.com/MUsmanCodes/Aura-ai-home",
+   "img": "projects/aura-ai-home.avif"
+  },
+  {
+   "id": "plant-disease-detection",
+   "title": "Plant Disease Detection System",
+   "cat": [
+    "Web",
+    "AI"
+   ],
+   "status": "Live",
+   "summary": "Detects crop leaf diseases from a photo and suggests the treatment. BSCS capstone.",
+   "points": [
+    "EfficientNet deep learning model",
+    "38 classes of healthy and diseased leaves",
+    "Upload a leaf photo or use the camera",
+    "Diagnosis with treatment advice"
+   ],
+   "problem": "Farmers lack quick access to plant pathologists → late detection, crop loss.",
+   "result": "Deep learning model + web demo that flags disease and suggests next steps.",
+   "stack": [
+    "Python",
+    "TensorFlow",
+    "EfficientNet",
+    "Flask",
+    "React",
+    "Tailwind CSS"
+   ],
+   "live": "https://musmancodes.github.io/Plant-Disease-Detection-System/",
+   "client": "Live Website · AI · BSCS Capstone",
+   "code": "https://github.com/MUsmanCodes/Plant-Disease-Detection-System",
+   "img": "projects/plant-disease.avif",
+   "demo": "#plant-lab"
+  },
+  {
+   "id": "hollow-row",
+   "title": "Hollow Row",
+   "cat": [
+    "Web"
+   ],
+   "status": "Live",
+   "client": "Live Website · 3D Horror Game",
+   "summary": "A third person horror game that runs in the browser.",
+   "points": [
+    "Story in four chapters, plus free play",
+    "Fight, hide, solve and escape",
+    "Rain, fog and water reflections",
+    "Plays on computer and phone"
+   ],
+   "problem": "3D games usually need a big download before you can play.",
+   "result": "Opens from a link and saves your place in the browser.",
+   "stack": [
+    "JavaScript",
+    "Three.js",
+    "WebGL",
+    "GLSL",
+    "Web Audio"
+   ],
+   "live": "https://musmancodes.github.io/Hollow-Row/",
+   "code": "https://github.com/MUsmanCodes/Hollow-Row",
+   "img": "projects/hollow-row.avif"
+  },
+  {
+   "id": "maptify",
+   "title": "Maptify",
+   "cat": "Web",
+   "status": "Live",
+   "client": "Live Website · Map App",
+   "summary": "Interactive map tool — search, pin and manage markers.",
+   "points": [
+    "Location search",
+    "Dynamic marker placement",
+    "Distance tools",
+    "Responsive map controls"
+   ],
+   "problem": "Map tools often stutter on mobile and break responsive layouts.",
+   "result": "Lightweight map UI with instant pinning on any screen.",
+   "stack": [
+    "React",
+    "JavaScript (ES6)",
+    "Tailwind CSS",
+    "Leaflet",
+    "Vite"
+   ],
+   "live": "https://musmancodes.github.io/Maptify/",
+   "code": "https://github.com/MUsmanCodes/maptify",
+   "img": "projects/maptify.webp"
+  },
+  {
+   "id": "golden-feast",
+   "title": "The Golden Feast",
+   "cat": "Web",
+   "status": "Live",
+   "client": "Live Website · Restaurant",
+   "summary": "Restaurant website with interactive menu and table booking.",
+   "points": [
+    "Category-filtered menu",
+    "Table booking form",
+    "Fluid grid layouts",
+    "Fast asset loading"
+   ],
+   "problem": "Restaurant sites load slowly and break on mid-size screens.",
+   "result": "Mobile-first UI with instant menu filtering and high Lighthouse scores.",
+   "stack": [
+    "React",
+    "Tailwind CSS",
+    "JavaScript (ES6)",
+    "Node.js",
+    "Vite"
+   ],
+   "live": "https://musmancodes.github.io/The-Golden-Feast-/",
+   "code": "https://github.com/MUsmanCodes/The-Golden-Feast-",
+   "img": "projects/golden-feast.webp"
+  },
+  {
+   "id": "desi-meat-mart",
+   "title": "Desi Meat Mart",
+   "cat": "Web",
+   "status": "Live",
+   "client": "Live Website · E-commerce",
+   "summary": "Halal meat ordering with custom cuts + WhatsApp checkout.",
+   "points": [
+    "Weight & cut selectors",
+    "Clean / sliced / minced prep options",
+    "Cart → WhatsApp order message",
+    "Mobile-first"
+   ],
+   "problem": "Local meat shops have no easy mobile ordering for custom cuts.",
+   "result": "Cart auto-converts into a WhatsApp order for instant confirmation.",
+   "stack": [
+    "React",
+    "Tailwind CSS",
+    "JavaScript",
+    "WhatsApp API",
+    "HTML/CSS"
+   ],
+   "live": "https://musmancodes.github.io/Desi-Meat-Mart/",
+   "code": "https://github.com/MUsmanCodes/Desi-Meat-Mart",
+   "img": "projects/desi-meat-mart.webp"
+  },
+  {
+   "id": "bike-management-apex",
+   "title": "Bike Management System",
+   "cat": "Enterprise",
+   "status": "Demo",
+   "live": "#bike-lab",
+   "liveLabel": "Open live demo",
+   "client": "Oracle APEX · Enterprise",
+   "summary": "Fleet, reservation & maintenance platform in Oracle APEX.",
+   "points": [
+    "Interactive reports: inventory, reservations",
+    "Maintenance schedules + status",
+    "Check-in / check-out forms",
+    "SQL + PL/SQL validations"
+   ],
+   "problem": "Manual fleet tracking → reservation conflicts, missing maintenance logs.",
+   "result": "One APEX portal with real-time availability and validated workflows.",
+   "stack": [
+    "Oracle APEX 23+",
+    "Oracle SQL",
+    "PL/SQL",
+    "Interactive Reports",
+    "Theme Roller"
+   ],
+   "code": "https://github.com/MUsmanCodes",
+   "img": "projects/bike-management-apex.webp"
+  },
+  {
+   "id": "german-qa",
+   "title": "German Client Apps — QA",
+   "cat": "QA",
+   "status": "Client / Private",
+   "client": "German Clients · QA",
+   "summary": "Manual QA + feature work on enterprise apps for German clients.",
+   "points": [
+    "Structured test cases",
+    "Regression + cross-browser cycles",
+    "Severity-ranked bug reports",
+    "Agile sprint delivery"
+   ],
+   "problem": "International enterprise clients demand near-zero defects and fast turnaround.",
+   "result": "High-severity bugs caught before release; faster, safer sprints.",
+   "stack": [
+    "Manual Testing",
+    "Test Cases",
+    "Bug Tracking",
+    "Regression",
+    "Jira / Agile"
+   ],
+   "img": "projects/german-qa.webp"
+  }
+ ],
+ "profile": {
+  "fullName": "Muhammad Usman Ramzan",
+  "title": "Software Engineer (BSCS)",
+  "roles": [
+   "Software Engineer",
+   "Full-Stack Developer",
+   "Oracle APEX Developer",
+   "QA Test Engineer",
+   "AI / Deep Learning Enthusiast"
+  ],
+  "location": "Wah Cantt, Punjab, Pakistan",
+  "city": "Wah Cantt",
+  "email": "usmanramzan655768@gmail.com",
+  "phone": "0322-0591711",
+  "phoneIntl": "+92 322 0591711",
+  "whatsapp": "923220591711",
+  "github": "https://github.com/MUsmanCodes",
+  "linkedin": "https://www.linkedin.com/in/muhammad-usman-a241b031b",
+  "university": "The University of Haripur",
+  "degree": "BS Computer Science (2020 – 2024), CGPA 2.8 / 4.0",
+  "languages": [
+   "English (professional)",
+   "Urdu (native)"
+  ],
+  "availability": "Open to Software Engineering, Oracle APEX, Full-Stack and QA roles — remote, on-site or freelance."
+ },
+ "about": [
+  "BSCS graduate — The University of Haripur (2020 – 2024).",
+  "Frontend: React, Tailwind CSS, HTML, CSS, JavaScript (ES6).",
+  "Backend & data: Python, Node.js, SQL.",
+  "Enterprise low-code: Oracle APEX — apps, forms, interactive reports.",
+  "QA: manual testing, test case execution, bug reporting for German clients (agile team).",
+  "Now building German application projects + Bike Management System in Oracle APEX.",
+  "AI: Plant Disease Detection (deep learning) — final-year capstone."
+ ],
+ "skills": [
+  {
+   "name": "React",
+   "cat": "Frontend",
+   "level": 94,
+   "note": "Components, hooks, state",
+   "icon": "react",
+   "color": "#61DAFB"
+  },
+  {
+   "name": "Tailwind CSS",
+   "cat": "Frontend",
+   "level": 95,
+   "note": "Utility-first responsive UI",
+   "icon": "tailwind",
+   "color": "#38BDF8"
+  },
+  {
+   "name": "HTML",
+   "cat": "Frontend",
+   "level": 96,
+   "note": "Semantic, accessible markup",
+   "icon": "html",
+   "color": "#E34F26"
+  },
+  {
+   "name": "CSS",
+   "cat": "Frontend",
+   "level": 94,
+   "note": "Flexbox, Grid, animations",
+   "icon": "css",
+   "color": "#3B82F6"
+  },
+  {
+   "name": "JavaScript (ES6)",
+   "cat": "Frontend",
+   "level": 92,
+   "note": "Async/await, modern syntax",
+   "icon": "js",
+   "color": "#F7DF1E"
+  },
+  {
+   "name": "Python",
+   "cat": "Backend & Data",
+   "level": 90,
+   "note": "Scripting, logic, AI pipelines",
+   "icon": "python",
+   "color": "#3776AB"
+  },
+  {
+   "name": "Node.js",
+   "cat": "Backend & Data",
+   "level": 88,
+   "note": "REST APIs, servers",
+   "icon": "node",
+   "color": "#5FA04E"
+  },
+  {
+   "name": "SQL",
+   "cat": "Backend & Data",
+   "level": 92,
+   "note": "Joins, queries, schema design",
+   "icon": "sql",
+   "color": "#F29111"
+  },
+  {
+   "name": "APEX App Development",
+   "cat": "Oracle APEX",
+   "level": 94,
+   "note": "Enterprise web apps",
+   "icon": "oracle",
+   "color": "#F80000"
+  },
+  {
+   "name": "APEX Forms",
+   "cat": "Oracle APEX",
+   "level": 92,
+   "note": "Dynamic CRUD + validation",
+   "icon": "oracle",
+   "color": "#F80000"
+  },
+  {
+   "name": "APEX Interactive Reports",
+   "cat": "Oracle APEX",
+   "level": 94,
+   "note": "Faceted search, analytics",
+   "icon": "oracle",
+   "color": "#F80000"
+  },
+  {
+   "name": "Manual Testing",
+   "cat": "Testing & QA",
+   "level": 93,
+   "note": "Functional, regression, smoke",
+   "icon": "qa",
+   "color": "#A855F7"
+  },
+  {
+   "name": "Test Case Execution",
+   "cat": "Testing & QA",
+   "level": 92,
+   "note": "Systematic runs & validation",
+   "icon": "cases",
+   "color": "#8B5CF6"
+  },
+  {
+   "name": "Bug Reporting",
+   "cat": "Testing & QA",
+   "level": 94,
+   "note": "Defect lifecycle, Jira/GitHub",
+   "icon": "bug",
+   "color": "#EC4899"
+  },
+  {
+   "name": "Deep Learning",
+   "cat": "AI",
+   "level": 82,
+   "note": "CNNs, computer vision",
+   "icon": "brain",
+   "color": "#FF6F00"
+  },
+  {
+   "name": "Kaggle",
+   "cat": "AI",
+   "level": 86,
+   "note": "Datasets & notebooks",
+   "icon": "kaggle",
+   "color": "#20BEFF"
+  },
+  {
+   "name": "Google Colab",
+   "cat": "AI",
+   "level": 88,
+   "note": "GPU training, benchmarking",
+   "icon": "colab",
+   "color": "#F9AB00"
+  },
+  {
+   "name": "GitHub",
+   "cat": "Tools",
+   "level": 92,
+   "note": "Version control, collaboration",
+   "icon": "github",
+   "color": "#8B949E"
+  },
+  {
+   "name": "Deployment",
+   "cat": "Tools",
+   "level": 88,
+   "note": "CI/CD, GitHub Pages, hosting",
+   "icon": "rocket",
+   "color": "#10B981"
+  },
+  {
+   "name": "VS Code",
+   "cat": "Tools",
+   "level": 95,
+   "note": "Primary IDE",
+   "icon": "vscode",
+   "color": "#007ACC"
+  },
+  {
+   "name": "Antigravity",
+   "cat": "Tools",
+   "level": 86,
+   "note": "AI-assisted dev tooling",
+   "icon": "spark",
+   "color": "#06B6D4"
+  },
+  {
+   "name": "Google AI Studio",
+   "cat": "Tools",
+   "level": 90,
+   "note": "Prompting, model APIs",
+   "icon": "gemini",
+   "color": "#8E75B2"
+  },
+  {
+   "name": "English",
+   "cat": "Languages",
+   "level": 90,
+   "note": "Professional working",
+   "icon": "globe",
+   "color": "#0EA5E9"
+  },
+  {
+   "name": "Urdu",
+   "cat": "Languages",
+   "level": 100,
+   "note": "Native",
+   "icon": "globe",
+   "color": "#22C55E"
+  }
+ ],
+ "experience": [
+  {
+   "role": "Oracle APEX Developer",
+   "org": "Bike Management System + German application projects",
+   "when": "Current",
+   "points": [
+    "Interactive reports for fleet inventory & maintenance",
+    "Dynamic forms for check-in / check-out",
+    "SQL + PL/SQL validation logic"
+   ],
+   "tags": [
+    "Oracle APEX",
+    "SQL",
+    "PL/SQL"
+   ]
+  },
+  {
+   "role": "QA Tester — Manual Testing",
+   "org": "German client projects (agile team)",
+   "when": "Client work",
+   "points": [
+    "Wrote & executed structured test cases",
+    "Regression + cross-browser testing",
+    "Reported defects with steps, evidence & severity"
+   ],
+   "tags": [
+    "Manual QA",
+    "Test Cases",
+    "Bug Reporting",
+    "Agile"
+   ]
+  },
+  {
+   "role": "Final-Year Capstone — AI",
+   "org": "The University of Haripur",
+   "when": "2024",
+   "points": [
+    "Plant Disease Detection from leaf images",
+    "CNN training on Google Colab GPUs",
+    "Kaggle datasets + data augmentation"
+   ],
+   "tags": [
+    "Python",
+    "Deep Learning",
+    "Colab",
+    "Kaggle"
+   ]
+  },
+  {
+   "role": "Web Developer — Personal Projects",
+   "org": "GitHub @MUsmanCodes",
+   "when": "Live",
+   "points": [
+    "Maptify — map & marker tool",
+    "The Golden Feast — restaurant UI",
+    "Desi Meat Mart — WhatsApp ordering"
+   ],
+   "tags": [
+    "React",
+    "Tailwind",
+    "JavaScript"
+   ]
+  }
+ ],
+ "education": [
+  {
+   "degree": "BS Computer Science",
+   "school": "The University of Haripur",
+   "year": "2020 – 2024",
+   "grade": "CGPA 2.8 / 4.0",
+   "courses": [
+    "Advanced Software Engineering",
+    "Database Management Systems",
+    "AI & Machine Learning Foundations",
+    "Final project: Plant Disease Detection"
+   ]
+  },
+  {
+   "degree": "Intermediate (Pre-Engineering / CS)",
+   "school": "Sir Syed College Campus 2, Wah Cantt",
+   "year": "2018 – 2020",
+   "grade": "",
+   "courses": [
+    "Applied Mathematics & Statistics",
+    "Physics & Computational Logic",
+    "Basic Software Concepts"
+   ]
+  },
+  {
+   "degree": "Matric (Science)",
+   "school": "Saint Paul High School, Wah Cantt",
+   "year": "2016 – 2018",
+   "grade": "",
+   "courses": [
+    "Computer Studies & Basic Programming",
+    "Physics & Chemistry",
+    "English Communication"
+   ]
+  }
+ ]
+}
